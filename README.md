@@ -83,14 +83,6 @@ A comprehensive RESTful API for cinema management with advanced features.
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saniashafeeq&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saniashafeeq&layout=compact&theme=radical)
-
----
-
 ## 🎓 Professional Development
 
 - **Freelancing Course** - Currently enrolled (Hisham Sarwar & Irfan Malik)
